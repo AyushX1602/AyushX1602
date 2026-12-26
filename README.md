@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header-v2.svg" alt="Ayush Pathak â€” Software Engineer & Co-Founder at SpiritLabs" width="100%" />
+  <img src="./assets/header-v2.svg" alt="Ayush Pathak - Software Engineer & Co-Founder at SpiritLabs" width="100%" />
 </div>
 
 <p align="left">
@@ -11,8 +11,8 @@
 
 ### Now
 
-- Co-founding & engineering **[SpiritLabs](https://spiritlabs.in/)** â€” **9 live web products** on Astro.js, Cloudflare Pages & Workers, generating **940K+ search impressions** and **32K+ organic clicks** (scaling *TypingProo* **10.6Ã—** in monthly clicks).
-- B.E. Computer Engineering in Pune (`2023â€“2027`).
+- Co-founding & engineering **[SpiritLabs](https://spiritlabs.in/)** — **9 live web products** on Astro.js, Cloudflare Pages & Workers, generating **940K+ search impressions** and **32K+ organic clicks** (scaling *TypingProo* **10.6x** in monthly clicks).
+- B.E. Computer Engineering in Pune (`2023-2027`).
 
 ---
 
@@ -20,17 +20,17 @@
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[SpiritLabs](https://spiritlabs.in/)** | Astro.js Â· Cloudflare Pages & Workers | 9 live web apps (*TypingProo*, *ToolJiffy*, *HeightComparisonOnline*, *KaomojiOnline*) with **940K+ impressions**. |
-| **[Spirit OS](https://spiritos-gilt.vercel.app/)** | Node.js Â· Express Â· Prisma Â· Gemini/Groq | Accessibility-first browser desktop with encrypted vault, LLM actions & Sarvam speech APIs. *Winner â€” Build in AI for India 2026 (600 teams).* |
-| **[EMERGE-AI](https://github.com/AyushX1602/Emerge-AI)** | Node.js Â· PostgreSQL Â· Prisma Â· Socket.IO | Emergency dispatch & hospital matching with atomic resource reservations, OSRM routing & real-time GPS alerts. |
-| **[Real-Chain](https://github.com/AyushX1602/Real-Chain)** | Solidity Â· Hardhat Â· React Â· MongoDB | Fractional real-estate RWA protocol on Base Sepolia â€” `ERC20Votes` snapshot-safe USDC dividends, O(1) engine (**11.54Ã—** gas savings), [Live Sandbox](https://real-chain-pi.vercel.app/). |
+| **[SpiritLabs](https://spiritlabs.in/)** | Astro.js · Cloudflare Pages & Workers | 9 live web apps (*TypingProo*, *ToolJiffy*, *HeightComparisonOnline*, *KaomojiOnline*) with **940K+ impressions**. |
+| **[Spirit OS](https://spiritos-gilt.vercel.app/)** | Node.js · Express · Prisma · Gemini/Groq | Accessibility-first browser desktop with encrypted vault, LLM actions & Sarvam speech APIs. *Winner - Build in AI for India 2026 (600 teams).* |
+| **[EMERGE-AI](https://github.com/AyushX1602/Emerge-AI)** | Node.js · PostgreSQL · Prisma · Socket.IO | Emergency dispatch & hospital matching with atomic resource reservations, OSRM routing & real-time GPS alerts. |
+| **[Real-Chain](https://github.com/AyushX1602/Real-Chain)** | Solidity · Hardhat · React · MongoDB | Fractional real-estate RWA protocol on Base Sepolia - `ERC20Votes` snapshot-safe USDC dividends, O(1) engine (**11.54x** gas savings), [Live Sandbox](https://real-chain-pi.vercel.app/). |
 
 ---
 
 ### Achievements
 
-- **Winner** â€” *Build in AI for India 2026* ([Spirit OS](https://spiritos-gilt.vercel.app/) Â· 600 teams)
-- **Winner** â€” *Mumbai Hacks 3.0 Ã— Tychi Labs* (90 teams, 540 participants)
+- **Winner** — *Build in AI for India 2026* ([Spirit OS](https://spiritos-gilt.vercel.app/) · 600 teams)
+- **Winner** — *Mumbai Hacks 3.0 x Tychi Labs* (90 teams, 540 participants)
 - **320+ problems solved** on LeetCode
 
 ---
@@ -39,8 +39,8 @@
 
 | Area | Technologies |
 |---|---|
-| **Languages** | TypeScript Â· JavaScript Â· Python Â· Java Â· C++ Â· Solidity |
-| **Frameworks** | React Â· Next.js Â· Astro.js Â· Node.js Â· Express Â· WebSockets |
-| **Databases** | PostgreSQL Â· MongoDB Â· Prisma |
-| **Cloud & DevOps** | Cloudflare Pages & Workers Â· AWS (EC2, ECS, ECR, EKS, S3) Â· Docker Â· Kubernetes Â· GitHub Actions Â· Linux |
-| **AI & Speech** | Gemini Â· Groq Â· MediaPipe Â· Sarvam Speech APIs |
+| **Languages** | TypeScript · JavaScript · Python · Java · C++ · Solidity |
+| **Frameworks** | React · Next.js · Astro.js · Node.js · Express · WebSockets |
+| **Databases** | PostgreSQL · MongoDB · Prisma |
+| **Cloud & DevOps** | Cloudflare Pages & Workers · AWS (EC2, ECS, ECR, EKS, S3) · Docker · Kubernetes · GitHub Actions · Linux |
+| **AI & Speech** | Gemini · Groq · MediaPipe · Sarvam Speech APIs |
