@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Ayush Pathak — Software Engineer & Co-Founder at SpiritLabs" width="100%" />
+  <img src="./assets/header-v2.svg" alt="Ayush Pathak — Software Engineer & Co-Founder at SpiritLabs" width="100%" />
 </div>
 
 <p align="left">
