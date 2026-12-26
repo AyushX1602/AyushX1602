@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <img src="./assets/banner.svg" alt="Ayush Pathak — Software Engineer & Co-Founder at SpiritLabs" width="100%" />
 </div>
 
@@ -51,5 +51,5 @@
 ---
 
 <p align="center">
-  <sub>✦ 限界を超えて — always building, always shipping ✦</sub>
+  <sub>✦ always building, always shipping ✦</sub>
 </p>
