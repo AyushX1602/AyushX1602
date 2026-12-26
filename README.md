@@ -1,48 +1,51 @@
-﻿<div align="center">
+﻿<div align="left">
 
-# Hi, I'm Ayush Pathak
+# Ayush Pathak
 
-**Full-Stack · AI Systems · Web3 / Smart Contracts · Open-Source Contributor**
+**Software Engineer · Full-Stack Development & Cloud**  
+Co-Founder at **SpiritLabs** · Pune, India
 
-[![Email](https://img.shields.io/badge/Email-ayushpathak16022005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushpathak16022005@gmail.com)
-[![Live Project](https://img.shields.io/badge/Featured_Demo-RealChain-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://real-chain-pi.vercel.app/)
-[![GitHub Followers](https://img.shields.io/github/followers/AyushX1602?style=for-the-badge&color=2563eb)](https://github.com/AyushX1602?tab=followers)
+[![Email](https://img.shields.io/badge/ayushpathak2005%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:ayushpathak2005@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-AyushX1602-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/AyushX1602)
+[![LeetCode](https://img.shields.io/badge/LeetCode-320%2B_Solved-18181b?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com)
 
 </div>
 
 ---
 
-### About Me
+### Now
 
-- Building full-stack applications, AI agent tooling, and gas-optimized Solidity smart contracts.
-- Active open-source contributor across TypeScript, Python, and Rust ecosystems (`trycua/cua`, `stdlib-js/stdlib`, `srpadmanabhuni/agentest`, `mxsm/rocketmq-rust`, `diced/zipline`, `napari/napari`).
-- Interested in developer tools, distributed systems, RWA settlement protocols, and practical ML systems.
-- Reach me at **ayushpathak16022005@gmail.com** for collaborations, open-source work, or engineering roles.
+- Co-founding & engineering **SpiritLabs** — **9 live web products** built with Astro.js, Cloudflare Pages & Workers, driving **940K+ search impressions** and **32K+ organic clicks** (including scaling *TypingProo* **10.6×** in monthly search clicks).
+- Contributing to open-source across TypeScript, Python, and Rust (`trycua/cua`, `stdlib-js/stdlib`, `srpadmanabhuni/agentest`, `mxsm/rocketmq-rust`, `diced/zipline`).
+- Studying B.E. Computer Engineering in Pune (`2023–2027`).
 
 ---
 
-### Featured Projects
+### Selected Work
 
-| Project | Stack | Highlights |
+| Project | Focus | Highlights |
 |---|---|---|
-| **[Real-Chain](https://github.com/AyushX1602/Real-Chain)** | Solidity · Hardhat · Express 5 · React 18 · MongoDB | Fractional real-estate RWA settlement on Base Sepolia with `ERC20Votes` snapshot-safe USDC dividends, O(1) accumulator (**11.54×** gas savings), 35 Hardhat tests, and [1-Click Sandbox Demo](https://real-chain-pi.vercel.app/). |
-| **[Fund-Flow-AI](https://github.com/AyushX1602/Fund-Flow-AI)** | Node.js · Python · ML · Full-Stack | AI-powered financial flow tracking and fraud detection platform with benchmarked pipelines. |
-| **[Site-GPT](https://github.com/AyushX1602/Site-GPT)** | Python · TypeScript · Web | End-to-end site intelligence and conversational retrieval system. |
-| **[Emerge-AI](https://github.com/AyushX1602/Emerge-AI)** | TypeScript · Python · Computer Vision | Real-time emergency response and multi-channel SOS detection platform. |
+| **SpiritLabs** | Web Products & Edge | 9 live apps (*TypingProo*, *ToolJiffy*, *HeightComparisonOnline*, *KaomojiOnline*) on Astro.js + Cloudflare Workers. |
+| **Spirit OS** | Accessibility & AI | Browser desktop with Node.js/Express/Prisma backend, encrypted vault, Gemini/Groq LLMs & Sarvam speech APIs. *Winner — Build in AI for India 2026 (600 teams).* |
+| **[EMERGE-AI](https://github.com/AyushX1602/Emerge-AI)** | Backend & Realtime | Emergency dispatch & hospital matching with atomic resource reservations, OSRM routing, GPS & Socket.IO. |
+| **[Real-Chain](https://github.com/AyushX1602/Real-Chain)** | Web3 & Systems | Fractional real-estate RWA protocol on Base Sepolia — `ERC20Votes` snapshot-safe USDC dividends, O(1) engine (**11.54×** gas savings), [Live Sandbox](https://real-chain-pi.vercel.app/). |
 
 ---
 
-### Core Stack
+### Highlights
 
-**Languages:** TypeScript · JavaScript · Python · Solidity · Java · SQL  
-**Frontend:** React · Next.js · Vite · Tailwind CSS  
-**Backend & Data:** Node.js · Express · FastAPI · MongoDB · PostgreSQL · Prisma  
-**Web3 & Tooling:** Hardhat · Ethers.js · OpenZeppelin · Base L2 · Docker · GitHub Actions
+- **Winner** — *Build in AI for India 2026* (Spirit OS · 600 teams)
+- **Winner** — *Mumbai Hacks 3.0 × Tychi Labs* (90 teams, 540 participants)
+- **320+ problems solved** on LeetCode
 
 ---
 
-<div align="center">
+### Tech Stack
 
-![Ayush's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyushX1602&show_icons=true&theme=transparent&hide_border=true)
-
-</div>
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript · JavaScript · Python · Java · C++ · Solidity |
+| **Frameworks** | React · Next.js · Astro.js · Node.js · Express · WebSockets |
+| **Data** | PostgreSQL · MongoDB · Prisma |
+| **Cloud & DevOps** | Cloudflare Pages & Workers · AWS (EC2, ECS, ECR, EKS, S3) · Docker · Kubernetes · GitHub Actions · Linux |
+| **AI & APIs** | Gemini · Groq · MediaPipe · Sarvam Speech APIs |
