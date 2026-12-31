@@ -1,46 +1,37 @@
-<div align="center">
-  <img src="./assets/header-v2.svg" alt="Ayush Pathak - Software Engineer & Co-Founder at SpiritLabs" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-room-light.svg" />
+  <img src="./assets/pixel-studio/pixel-room-dark.svg" width="100%" alt="Ayush Pathak's pixel studio" />
+</picture>
 
-<p align="left">
-  <a href="https://spiritlabs.in/"><img src="https://img.shields.io/badge/SpiritLabs-spiritlabs.in-161b22?style=flat-square&logo=cloudflare&logoColor=f38020" alt="SpiritLabs" /></a>
-  <a href="https://spiritos-gilt.vercel.app/"><img src="https://img.shields.io/badge/Spirit_OS-Live_Demo-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Spirit OS" /></a>
-  <a href="mailto:ayushpathak2005@gmail.com"><img src="https://img.shields.io/badge/Email-ayushpathak2005%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" /></a>
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-320%2B_Solved-161b22?style=flat-square&logo=leetcode&logoColor=ffa116" alt="LeetCode" /></a>
+<sub>The window shows the weather in Earth right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<p><a href="https://github.com/AyushX1602">GitHub</a> · <a href="https://spiritlabs.in/">SpiritLabs</a> · <a href="https://spiritos-gilt.vercel.app/">Spirit OS</a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/studio-about-light.svg" />
+  <img src="./assets/pixel-studio/studio-about-dark.svg" width="100%" alt="About Ayush Pathak: Full-stack & AI engineer" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-hud-light.svg" />
+  <img src="./assets/pixel-studio/pixel-hud-dark.svg" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-header-light.svg" />
+  <img src="./assets/pixel-studio/pixel-header-dark.svg" width="100%" alt="Projects" />
+</picture>
+
+<p>
+  <a href="https://github.com/AyushX1602/Real-Chain"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-card-real-chain-light.svg" /><img src="./assets/pixel-studio/pixel-card-real-chain-dark.svg" width="49%" alt="Real-Chain" /></picture></a>
+  <a href="https://github.com/AyushX1602/Emerge-AI"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-card-emerge-ai-light.svg" /><img src="./assets/pixel-studio/pixel-card-emerge-ai-dark.svg" width="49%" alt="Emerge-AI" /></picture></a>
+  <a href="https://github.com/AyushX1602/Recursia-Dx-ML-"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-card-recursia-dx-ml-light.svg" /><img src="./assets/pixel-studio/pixel-card-recursia-dx-ml-dark.svg" width="49%" alt="Recursia-Dx-ML-" /></picture></a>
+  <a href="https://github.com/AyushX1602/Secound_Brain"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/pixel-card-secound-brain-light.svg" /><img src="./assets/pixel-studio/pixel-card-secound-brain-dark.svg" width="49%" alt="Secound_Brain" /></picture></a>
 </p>
 
-### Now
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/studio-log-light.svg" />
+  <img src="./assets/pixel-studio/studio-log-dark.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-- Co-founding & engineering **[SpiritLabs](https://spiritlabs.in/)** — **9 live web products** on Astro.js, Cloudflare Pages & Workers, generating **940K+ search impressions** and **32K+ organic clicks** (scaling *TypingProo* **10.6x** in monthly clicks).
-- B.E. Computer Engineering in Pune (`2023-2027`).
-
----
-
-### Selected Work
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **[SpiritLabs](https://spiritlabs.in/)** | Astro.js · Cloudflare Pages & Workers | 9 live web apps (*TypingProo*, *ToolJiffy*, *HeightComparisonOnline*, *KaomojiOnline*) with **940K+ impressions**. |
-| **[Spirit OS](https://spiritos-gilt.vercel.app/)** | Node.js · Express · Prisma · Gemini/Groq | Accessibility-first browser desktop with encrypted vault, LLM actions & Sarvam speech APIs. *Winner - Build in AI for India 2026 (600 teams).* |
-| **[EMERGE-AI](https://github.com/AyushX1602/Emerge-AI)** | Node.js · PostgreSQL · Prisma · Socket.IO | Emergency dispatch & hospital matching with atomic resource reservations, OSRM routing & real-time GPS alerts. |
-| **[Real-Chain](https://github.com/AyushX1602/Real-Chain)** | Solidity · Hardhat · React · MongoDB | Fractional real-estate RWA protocol on Base Sepolia - `ERC20Votes` snapshot-safe USDC dividends, O(1) engine (**11.54x** gas savings), [Live Sandbox](https://real-chain-pi.vercel.app/). |
-
----
-
-### Achievements
-
-- **Winner** — *Build in AI for India 2026* ([Spirit OS](https://spiritos-gilt.vercel.app/) · 600 teams)
-- **Winner** — *Mumbai Hacks 3.0 x Tychi Labs* (90 teams, 540 participants)
-- **320+ problems solved** on LeetCode
-
----
-
-### Tech Stack
-
-| Area | Technologies |
-|---|---|
-| **Languages** | TypeScript · JavaScript · Python · Java · C++ · Solidity |
-| **Frameworks** | React · Next.js · Astro.js · Node.js · Express · WebSockets |
-| **Databases** | PostgreSQL · MongoDB · Prisma |
-| **Cloud & DevOps** | Cloudflare Pages & Workers · AWS (EC2, ECS, ECR, EKS, S3) · Docker · Kubernetes · GitHub Actions · Linux |
-| **AI & Speech** | Gemini · Groq · MediaPipe · Sarvam Speech APIs |
+<sub>Pixel Studio · updated daily via GitHub Actions</sub>
